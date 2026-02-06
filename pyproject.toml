@@ -1,12 +1,12 @@
 [project]
-name = "kill-process-mcp"
+name = "iflow-mcp_misiektoja-kill-process-mcp"
 version = "1.1"
 description = "AI-powered cross-platform MCP server exposing LLM-accessible tools to list and terminate OS processes via natural language queries"
 readme = "README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICEN[CS]E*"]
 authors = [{ name = "Michal Szymanski", email = "misiektoja-github@rm-rf.ninja" }]
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
   "mcp>=1.9.4",
   "psutil"
@@ -23,3 +23,6 @@ kill-process-mcp = "kill_process_mcp:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
